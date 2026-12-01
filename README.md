@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# غرفة الدراسة التشاركية — Mastery Study Room
 
-## Getting Started
+منصة **Mastery Study Room** هي بيئة مذاكرة تشاركية تفاعلية مصممة لمساعدة الطلاب على رفع التركيز، تنظيم خطط المراجعة، ومتابعة الإنجاز الجماعي في الوقت الفعلي.
 
-First, run the development server:
+## المميزات الرئيسية
+
+- **مؤقت بومودورو التفاعلي (Pomodoro Hero):** إدارة جلسات التركيز والراحة بدقة مع إحصائيات الإنجاز.
+- **خارطة الطريق الدراسية (Roadmap):** تتبع الوحدات والمفاهيم المطلوب إتقانها خطوة بخطوة.
+- **غرفة الدراسة المباشرة (Live Roster):** متابعة حالة الزملاء المتواجدين في الجلسة لتعزيز الالتزام الجماعي.
+- **شريك المذاكرة (Partner Lifeline):** آلية دعم وتحفيز متبادل بين شركاء الدراسة.
+- **مساحة العمل (Workspace Panel):** دعم كامل لكتابة الملاحظات بصيغة Markdown والمعادلات الرياضية عبر KaTeX.
+
+## التقنيات المستخدمة
+
+- **الإطار واللغة:** Next.js, React, TypeScript
+- **التصميم:** Tailwind CSS, Lucide Icons
+- **قاعدة البيانات والمزامنة اللحظية:** Supabase
+- **تنسيق المحتوى:** React Markdown, remark-gfm, rehype-katex, Canvas Confetti
+
+## التشغيل المحلي
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## المطور
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+تم تصميم وتطوير هذا المشروع بواسطة **أمير لباز (Amir Lebbaz)** — [@amir-lebbaz](https://github.com/amir-lebbaz)
